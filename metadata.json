@@ -1,0 +1,7 @@
+{
+  "name": "旺旺小助手",
+  "description": "一款日常陪伴应用，拥有一只互动小狗，可管理您的日程、提供新闻更新并陪伴您。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

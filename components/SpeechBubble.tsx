@@ -1,3 +1,4 @@
+
 import React from 'react';
 
 interface SpeechBubbleProps {
@@ -5,9 +6,12 @@ interface SpeechBubbleProps {
   isTyping: boolean;
 }
 
+/**
+ * 对话气泡：展示旺旺当前正在说的话
+ */
 const SpeechBubble: React.FC<SpeechBubbleProps> = ({ text, isTyping }) => {
   return (
-    <div className="relative max-w-[95%] mx-auto mb-4 z-10">
+    <div className="relative max-w-[95%] mx-auto mb-4 z-10 transition-all">
       <div className="bg-white border-2 border-orange-200 rounded-3xl p-6 shadow-lg relative min-h-[100px] flex items-center justify-center">
         {isTyping ? (
           <div className="flex space-x-2">
@@ -21,7 +25,7 @@ const SpeechBubble: React.FC<SpeechBubbleProps> = ({ text, isTyping }) => {
           </div>
         )}
         
-        {/* Triangle Tail */}
+        {/* 指向旺旺的小尾巴 */}
         <div className="absolute -bottom-3 left-1/2 transform -translate-x-1/2 w-6 h-6 bg-white border-b-2 border-r-2 border-orange-200 rotate-45"></div>
       </div>
     </div>
